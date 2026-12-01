@@ -76,7 +76,6 @@ Weiwei Fu, **Heqing Huang<sup>\*</sup>**, Yifan Zhang, Weibin Lee, Jianping Wang
 <!-- *IEEE Transactions on Dependable and Secure Computing*. -->
 
 
-
 ### OOPSLA'26
 [**Revisiting Path Coverage Tracing from a Node-Centric View**](https://5hadowblad3.github.io/files/OOPSLA26-InsOpt.pdf)  
 **Heqing HUANG**, Zhendong Su   
@@ -117,7 +116,6 @@ Weiwei Fu, **Heqing Huang<sup>\*</sup>**, Yifan Zhang, Ke Zhang, Jin Huang, Weib
 [[Artifacts]](https://aoooooa.github.io/ICSFuzz_.github.io/)
 
 
-
 ### CSUR‘25
 [**LLMs in Software Security: A Survey of Vulnerability Detection Techniques and Insights**](https://arxiv.org/abs/2502.07049)    
 Ze Sheng, Zhicheng Chen, Shuning Gu, **Heqing Huang**, Guofei Gu, Jeff Huang.      
@@ -131,6 +129,7 @@ Ze Sheng, Qingxiao Xu, Jianwei Huang, Matthew Woodcock, **Heqing Huang**, Alasta
 ### TOCS'25
 [**GIANTSAN: Efficient Operation-Level Memory Sanitization with Segment Folding**](https://dl.acm.org/doi/10.1145/3742426) [[Artifacts]](https://github.com/5hadowblad3/GiantSan-Artifact)    
 Hao Ling, **Heqing Huang<sup>\*</sup>**, Chengpeng Wang, Yuandao Cai, Charles Zhang.   
+Invited extension of GIANTSAN by the chair of ASPLOS'24.    
 <!-- *ACM Transactions on Computer Systems*   -->
 
 
